@@ -1,0 +1,111 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+}
+
+body{
+background:#016971;
+color:white;
+}
+
+/* Navbar */
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 10%;
+background:#031a33;
+}
+
+.logo span{
+color:#00c3ff;
+}
+
+nav a{
+margin-left:20px;
+text-decoration:none;
+color:white;
+font-weight:bold;
+}
+
+nav a:hover{
+color:#00c3ff;
+}
+
+/* Home */
+
+.home{
+text-align:center;
+padding:100px 20px;
+}
+
+.home span{
+color:#00c3ff;
+}
+
+.btn{
+display:inline-block;
+margin-top:20px;
+padding:10px 25px;
+border:2px solid #00c3ff;
+border-radius:30px;
+text-decoration:none;
+color:white;
+}
+
+/* Sections */
+
+.title{
+text-align:center;
+font-size:40px;
+margin:60px 0;
+}
+
+/* Cards */
+
+.card{
+background:#032c55;
+padding:25px;
+margin:20px auto;
+width:80%;
+border-radius:20px;
+box-shadow:0 0 15px #00c3ff;
+}
+
+/* Contact */
+
+.contact form{
+display:flex;
+flex-direction:column;
+width:80%;
+margin:auto;
+}
+
+.contact input,
+.contact textarea{
+margin:10px 0;
+padding:12px;
+border-radius:10px;
+border:none;
+}
+
+.contact button{
+padding:12px;
+border:none;
+background:#00c3ff;
+color:black;
+font-weight:bold;
+border-radius:10px;
+}
+
+/* Footer */
+
+footer{
+text-align:center;
+padding:20px;
+margin-top:40px;
+background:#031a33;
+}
